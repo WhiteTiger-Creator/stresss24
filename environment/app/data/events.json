@@ -1,0 +1,226 @@
+[
+  {
+    "connection_id": "cxn-401",
+    "connected_ms": 17400000000000,
+    "severity": "critical",
+    "gateway": "hq-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-402",
+    "connected_ms": 17400000000250,
+    "severity": "Critical",
+    "gateway": "hq-gw",
+    "detector": "session token hijack",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-403",
+    "connected_ms": 17400000000800,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "geo condition tampering",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-410",
+    "connected_ms": 17400000001100,
+    "severity": "HIGH ",
+    "gateway": "remote-gw",
+    "detector": "posture violation flood",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-411",
+    "connected_ms": 17400000001500,
+    "severity": "high",
+    "gateway": "remote-gw",
+    "detector": "session replay storm",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-420",
+    "connected_ms": 17400000002000,
+    "severity": "high",
+    "gateway": "vendor-gw",
+    "detector": "wide subnet abuse",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-404",
+    "connected_ms": 17400000003000,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "tls downgrade exploit",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-405",
+    "connected_ms": 17400000003150,
+    "severity": "critical",
+    "gateway": "hq-gw",
+    "detector": "session credential theft",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-430",
+    "connected_ms": 17400000003400,
+    "severity": "critical",
+    "gateway": "mobile-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-431",
+    "connected_ms": 17400000003700,
+    "severity": "critical",
+    "gateway": "dc-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-440",
+    "connected_ms": 17400000003900,
+    "severity": "high",
+    "gateway": "cloud-gw",
+    "detector": "access log tampering burst",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-441",
+    "connected_ms": 17400000005200,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "privileged acl grant",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-442",
+    "connected_ms": 17400000005400,
+    "severity": "medium",
+    "gateway": "remote-gw",
+    "detector": "unfamiliar vpn client",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-443",
+    "connected_ms": 17400000005500,
+    "severity": "low",
+    "gateway": "vendor-gw",
+    "detector": "stale session reuse",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-444",
+    "connected_ms": 17400000005600,
+    "severity": "medium",
+    "gateway": "cloud-gw",
+    "detector": "connect from tor exit",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-450",
+    "connected_ms": 17400000006200,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "malicious route injection",
+    "dismissed": true
+  },
+  {
+    "connection_id": "cxn-451",
+    "connected_ms": 17400000006300,
+    "severity": "critical",
+    "gateway": "remote-gw",
+    "detector": "posture violation flood",
+    "dismissed": "yes"
+  },
+  {
+    "connection_id": "cxn-460",
+    "connected_ms": 17400000007200,
+    "severity": "high",
+    "gateway": "dc-gw",
+    "detector": "session replay storm",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-461",
+    "connected_ms": 17400000007350,
+    "severity": "critical",
+    "gateway": "dc-gw",
+    "detector": "session replay storm",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-470",
+    "connected_ms": 17400000008200,
+    "severity": "high",
+    "gateway": "vendor-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-471",
+    "connected_ms": 17400000008500,
+    "severity": "high",
+    "gateway": "mobile-gw",
+    "detector": "brute force auth lockout",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-472",
+    "connected_ms": 17400000008800,
+    "severity": "critical",
+    "gateway": "hq-gw",
+    "detector": "privileged group grant",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-473",
+    "connected_ms": 17400000009200,
+    "severity": "high",
+    "gateway": "remote-gw",
+    "detector": "exfil via split tunnel",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-474",
+    "connected_ms": 17400000009400,
+    "severity": "critical",
+    "gateway": "cloud-gw",
+    "detector": "device posture anomaly",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-480",
+    "connected_ms": 17400000010200,
+    "severity": "high",
+    "gateway": "vendor-gw",
+    "detector": "credential in profile",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-481",
+    "connected_ms": 17400000010290,
+    "severity": "high",
+    "gateway": "vendor-gw",
+    "detector": "signing key exposure",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-401",
+    "connected_ms": 17400000000120,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-440",
+    "connected_ms": 17400000003900,
+    "severity": "critical",
+    "gateway": "cloud-gw",
+    "detector": "access log tampering burst",
+    "dismissed": false
+  }
+]

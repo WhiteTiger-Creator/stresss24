@@ -1,0 +1,74 @@
+[
+  {
+    "gateway": "dc-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000007150,
+    "end_ms": 17400000007400
+  },
+  {
+    "gateway": "hq-gw",
+    "severity_scope": "critical",
+    "start_ms": 17400000008750,
+    "end_ms": 17400000008850
+  },
+  {
+    "gateway": "mobile-gw",
+    "severity_scope": "high",
+    "start_ms": 17400000008450,
+    "end_ms": 17400000008480
+  },
+  {
+    "gateway": "remote-gw",
+    "severity_scope": "high",
+    "start_ms": 17400000001000,
+    "end_ms": 17400000001200
+  },
+  {
+    "gateway": "hq-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000000200,
+    "end_ms": 17400000000300
+  },
+  {
+    "gateway": "hq-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000000300,
+    "end_ms": 17400000000360
+  },
+  {
+    "gateway": "vendor-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000001800,
+    "end_ms": 17400000001847
+  },
+  {
+    "gateway": "cloud-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000003700,
+    "end_ms": 17400000003761
+  },
+  {
+    "gateway": "vendor-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000008000,
+    "end_ms": 17400000008071
+  },
+  {
+    "gateway": "mobile-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000008300,
+    "end_ms": 17400000008391
+  },
+  {
+    "gateway": "remote-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000009000,
+    "end_ms": 17400000009047
+  },
+  {
+    "gateway": "vendor-gw",
+    "severity_scope": "all",
+    "start_ms": 17400000010000,
+    "end_ms": 17400000010061
+  }
+]

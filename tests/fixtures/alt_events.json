@@ -1,0 +1,98 @@
+[
+  {
+    "connection_id": "cx-01",
+    "connected_ms": 17400000000000,
+    "severity": "critical",
+    "gateway": "hq-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-02",
+    "connected_ms": 17400000000350,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "session token hijack",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-03",
+    "connected_ms": 17400000001600,
+    "severity": "high",
+    "gateway": "vendor-gw",
+    "detector": "session replay storm",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-04",
+    "connected_ms": 17400000002100,
+    "severity": "critical",
+    "gateway": "remote-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-05",
+    "connected_ms": 17400000002500,
+    "severity": "high",
+    "gateway": "mobile-gw",
+    "detector": "malicious route injection",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-06",
+    "connected_ms": 17400000003100,
+    "severity": "critical",
+    "gateway": "cloud-gw",
+    "detector": "device posture anomaly",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-07",
+    "connected_ms": 17400000003700,
+    "severity": "high",
+    "gateway": "dc-gw",
+    "detector": "credential in profile",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-08",
+    "connected_ms": 17400000004100,
+    "severity": "medium",
+    "gateway": "hq-gw",
+    "detector": "privileged group grant",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-09",
+    "connected_ms": 17400000004300,
+    "severity": "low",
+    "gateway": "vendor-gw",
+    "detector": "stale session reuse",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-10",
+    "connected_ms": 17400000004700,
+    "severity": "high",
+    "gateway": "remote-gw",
+    "detector": "posture violation flood",
+    "dismissed": true
+  },
+  {
+    "connection_id": "cx-11",
+    "connected_ms": 17400000005100,
+    "severity": "high",
+    "gateway": "cloud-gw",
+    "detector": "access log tampering burst",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cx-12",
+    "connected_ms": 17400000005400,
+    "severity": "high",
+    "gateway": "hq-gw",
+    "detector": "geo condition tampering",
+    "dismissed": false
+  }
+]
