@@ -222,5 +222,61 @@
     "gateway": "cloud-gw",
     "detector": "access log tampering burst",
     "dismissed": false
+  },
+  {
+    "connection_id": "cxn-450",
+    "connected_ms": 17400000009000,
+    "severity": "critical",
+    "gateway": "remote-gw",
+    "detector": "malicious route injection",
+    "dismissed": "no"
+  },
+  {
+    "connection_id": "cxn-451",
+    "connected_ms": 17400000009250,
+    "severity": "critical",
+    "gateway": "cloud-gw",
+    "detector": "session token hijack",
+    "dismissed": " YES "
+  },
+  {
+    "connection_id": "cxn-452",
+    "connected_ms": 17400000009500,
+    "severity": "high",
+    "gateway": "dc-gw",
+    "detector": "credential  stuffing   burst",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-453",
+    "connected_ms": 17400000009800,
+    "severity": " critical ",
+    "gateway": "vendor-gw",
+    "detector": "beacon callback drift",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-454",
+    "connected_ms": "17400000010000",
+    "severity": "high",
+    "gateway": "mobile-gw",
+    "detector": "port scan sweep",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-455",
+    "connected_ms": "n/a",
+    "severity": "critical",
+    "gateway": "hq-gw",
+    "detector": "dns tunneling exfil",
+    "dismissed": false
+  },
+  {
+    "connection_id": "cxn-401",
+    "connected_ms": 17400000000300,
+    "severity": "critical",
+    "gateway": "hq-gw",
+    "detector": "malicious   route  injection",
+    "dismissed": false
   }
 ]
