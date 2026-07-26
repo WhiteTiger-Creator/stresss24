@@ -71,6 +71,8 @@
       "chain_digest_checksum",
       "max_chain_reach_score",
       "chain_reach_digest_checksum",
+      "max_chain_influence_score",
+      "chain_influence_digest_checksum",
       "signal_digest_checksum",
       "critical_escalation_ids",
       "critical_escalation_count",
@@ -264,6 +266,8 @@
         "chain_digest_checksum",
         "max_chain_reach_score",
         "chain_reach_digest_checksum",
+        "max_chain_influence_score",
+        "chain_influence_digest_checksum",
         "signal_digest_checksum",
         "critical_escalation_ids",
         "critical_escalation_count",
@@ -296,6 +300,7 @@
       "correlate_chains",
       "score_chains",
       "propagate_chain_reach",
+      "propagate_chain_influence",
       "build_signals"
     ],
     "patched_workflow": "/app/workflow/export_report.py",
@@ -394,6 +399,8 @@
       "max_chain_risk_score": "maximum chain_risk_score across final signal rows (0 when none)",
       "chain_digest_checksum": "sha256('|'.join(chain_digest values in final signal order)) lowercase 64 hex chars",
       "max_chain_reach_score": "maximum chain_reach_score across final signal rows (0 when none)",
+      "max_chain_influence_score": "maximum chain_influence_score across final signal rows (0 when none); chain influence is the #ZTA-5398 synchronous fixed point",
+      "chain_influence_digest_checksum": "SHA256 over the per-row chain_influence_digest values joined by a single '|'",
       "chain_reach_digest_checksum": "sha256('|'.join(chain_reach_digest values in final signal order)) lowercase 64 hex chars",
       "signal_digest_checksum": "sha256('|'.join(signal_digest values in final signal order)) lowercase 64 hex chars"
     },
@@ -434,6 +441,9 @@
         "chain_reach_depth",
         "chain_reach_path",
         "chain_reach_digest",
+        "chain_influence_score",
+        "chain_influence_rounds",
+        "chain_influence_digest",
         "signal_digest"
       ],
       "sort": "connected_ms desc, severity rank desc, chain_risk_score desc, chain_reach_score desc, override_pressure_score desc, connection_id asc",
@@ -447,7 +457,10 @@
         "chain_reach_path": "JSON array (list) of chain_id strings naming the strongest reach path in order. Emit the array itself, not a joined string. The 'comma_joined_chain_reach_path' token used inside chain_reach_digest and signal_digest is a DIGEST-ONLY derivation (','.join of this array) and does not change the emitted field type, which is the array.",
         "chain_reach_score": "integer",
         "chain_reach_depth": "integer",
-        "override_pressure_score": "integer"
+        "override_pressure_score": "integer",
+        "chain_influence_score": "integer",
+        "chain_influence_rounds": "integer",
+        "chain_influence_digest": "string"
       }
     }
   },
@@ -474,7 +487,8 @@
     "chain_id": "first 10 lowercase SHA1 hex chars of comma_joined_chain_connection_ids",
     "chain_reach_digest": "first 12 lowercase SHA256 hex chars of chain_id|chain_reach_score|chain_reach_depth|comma_joined_chain_reach_path",
     "signal_digest": "first 12 lowercase SHA1 hex chars of connection_id|connected_ms|severity|gateway|detector|override_pressure_score|pressure_index|chain_id|chain_size|chain_span_ms|chain_risk_score|chain_digest|chain_reach_score|chain_reach_depth|comma_joined_chain_reach_path|chain_reach_digest",
-    "escalation_ledger_checksum": "SHA-256 over one line per signal row in escalated.jsonl export order, `connection_id|escalation_pressure|c|carry_out` with c=1 for an escalation-critical row else 0, joined by a single newline, no trailing newline, hashed over UTF-8. The values themselves are governed by the dossier."
+    "escalation_ledger_checksum": "SHA-256 over one line per signal row in escalated.jsonl export order, `connection_id|escalation_pressure|c|carry_out` with c=1 for an escalation-critical row else 0, joined by a single newline, no trailing newline, hashed over UTF-8. The values themselves are governed by the dossier.",
+    "chain_influence_digest": "first 12 lowercase SHA256 hex chars of chain_id|chain_influence_score|chain_influence_rounds"
   },
   "semantics_source": {
     "notes": "This document is the output contract only: CLI shapes, report schemas, exact key sets, checksum serialization and digest payload encodings. It does NOT define how values are derived.",
